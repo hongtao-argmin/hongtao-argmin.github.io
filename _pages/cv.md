@@ -1,7 +1,7 @@
 ---
 title: CV
 permalink: /cv/
-nav: True
+nav: true
 nav_order: 4
 # Navbar links straight to the PDF (same tab; see nav_url in _includes/header.liquid).
 nav_url: /assets/pdf/CV.pdf
